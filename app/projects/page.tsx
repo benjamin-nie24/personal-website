@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AgentDBPreview } from "../components/agentdb-preview";
 import { SectionPage } from "../components/section-page";
 import { ScutePreview } from "../components/scute-preview";
 
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 const projects = [
   {
     name: "AgentDB",
+    preview: AgentDBPreview,
     description: "Co-developed a C++ database for tracing AI agent workflows and investigating failures with SQL and Python. Storing repeated prompts, messages, and tool outputs only once cut storage use by 70.5% in tests with 2,000 simulated workflows.",
     technologies: ["C++20", "Python", "SQL", "CMake", "Docker", "GitHub Actions"],
     accent: "bg-lavender",
@@ -42,7 +44,7 @@ export default function ProjectsPage() {
                     </li>
                   ))}
                 </ul>
-                {Preview && <Preview />}
+                <Preview />
                 {repository && (
                   <footer className="border-t border-black/10 pt-4">
                     <a

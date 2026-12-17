@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { PreviewPlaybackButton } from "./preview-playback-button";
 
 // Recorded from Scute's A* search at 2493115, after obsolete heap entries are skipped.
 import search from "./scute-search.json";
@@ -279,14 +280,7 @@ export function ScutePreview() {
       <figcaption className="flex min-h-12 items-center justify-between gap-3 text-sm leading-snug text-black/65">
         <span className="motion-reduce:hidden">{captions[stage]}</span>
         <span className="hidden motion-reduce:inline">{captions[captions.length - 1]}</span>
-        <button type="button" onClick={() => setPlaying((active) => !active)}
-          aria-label={playing ? "Pause route tour" : "Resume route tour"}
-          className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 rounded-sm font-medium text-blue hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 motion-reduce:hidden">
-          <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 fill-current">
-            <path d={playing ? "M2 1h3v10H2z M7 1h3v10H7z" : "M2 1l9 5-9 5z"} />
-          </svg>
-          {playing ? "Pause" : "Resume"}
-        </button>
+        <PreviewPlaybackButton playing={playing} label="route tour" onToggle={() => setPlaying((active) => !active)} />
       </figcaption>
     </figure>
   );
