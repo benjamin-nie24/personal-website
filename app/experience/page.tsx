@@ -3,7 +3,7 @@ import { SectionPage } from "../components/section-page";
 
 export const metadata: Metadata = {
   title: "Experience | Benjamin Nie",
-  description: "Benjamin Nie’s experience in software engineering, computational research, and student leadership.",
+  description: "Benjamin Nie’s experience in software engineering and computational research.",
 };
 
 const experience = [
@@ -22,14 +22,6 @@ const experience = [
     dates: "Aug 2025 – Present",
     color: "bg-lavender",
     description: "Built a Python workflow for BACE1 binding research. Screened 20,384 distances between atoms to identify 12 candidate pairings and used RDKit to explore changes at three positions.",
-  },
-  {
-    title: "Programming Projects Lead",
-    organization: "Future Business Leaders of America",
-    location: "Ijamsville, MD",
-    dates: "Sep 2023 – Jun 2026",
-    color: "bg-brick",
-    description: "Maintained and updated the chapter website for more than 200 members using HTML and CSS.",
   },
 ];
 

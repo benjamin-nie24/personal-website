@@ -14,7 +14,7 @@ export default function AboutPage() {
           I’m Benjamin Nie, a computer science student at the University of Maryland, College Park.
         </p>
         <p className="mt-4 max-w-[62ch] leading-relaxed text-black/75">
-          My work spans full-stack development and computational research. Through UMD’s App Dev Club, I’m helping develop Structora’s Assessments dashboard, including shared state, data integrity, and AI-generated project briefs.
+          My work spans database systems, full-stack development, and computational research. I helped build AgentDB, a database for tracing AI agent workflows. Through UMD’s App Dev Club, I’m developing Structora’s Assessments dashboard for building design teams.
         </p>
         <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 font-medium text-blue underline-offset-4">
           <a href="/benjamin-nie-resume.pdf" className="underline decoration-blue/50 hover:decoration-blue">
@@ -45,13 +45,16 @@ export default function AboutPage() {
             Technical skills
           </h2>
           <p className="mt-3 leading-relaxed text-black/75">
-            Java, Python, JavaScript, TypeScript, SQL, HTML, and CSS.
+            Java, Python, C++, SQL, JavaScript, TypeScript, HTML, and CSS.
           </p>
           <p className="mt-3 leading-relaxed text-black/75">
-            React, Next.js, Flask, Express, Flutter, NumPy, Pandas, and Matplotlib.
+            React, Node.js, Express.js, Flask, Next.js, Flutter, NumPy, Pandas, and Matplotlib.
           </p>
           <p className="mt-3 leading-relaxed text-black/75">
-            PostgreSQL, MongoDB, Firebase, Supabase, Git, Postman, Node.js, Vite, Render, and Vercel.
+            Git, GitHub, Docker, CMake, GitHub Actions, VS Code, Eclipse, and Postman.
+          </p>
+          <p className="mt-3 leading-relaxed text-black/75">
+            PostgreSQL, MongoDB, Firebase, Supabase, Render, and Vercel.
           </p>
         </section>
       </div>

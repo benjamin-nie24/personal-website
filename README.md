@@ -1,13 +1,13 @@
 # Benjamin Nie | Personal Portfolio
 
-A portfolio of software engineering projects, computational research, and student leadership experience. Built with the Next.js App Router, React, TypeScript, and Tailwind CSS.
+A portfolio of software engineering projects and computational research. Built with the Next.js App Router, React, TypeScript, and Tailwind CSS.
 
 ## Site overview
 
 | Section | Route | Content |
 | --- | --- | --- |
-| Experience | `/experience` | Roles in software engineering, computational research, and student leadership. |
-| Projects | `/projects` | [Scute](https://github.com/benjamin-nie24/scute), a walking route planner for the University of Maryland campus. |
+| Experience | `/experience` | Software engineering and computational research internships. |
+| Projects | `/projects` | AgentDB, a database for AI agent workflows, and [Scute](https://github.com/benjamin-nie24/scute), a campus walking route planner. |
 | About | `/about` | Education, technical skills, and links to the résumé and GitHub profile. |
 
 ## Local development

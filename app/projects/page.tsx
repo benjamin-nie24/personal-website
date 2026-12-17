@@ -4,15 +4,21 @@ import { ScutePreview } from "../components/scute-preview";
 
 export const metadata: Metadata = {
   title: "Projects | Benjamin Nie",
-  description: "Scute, a campus walking route planner built by Benjamin Nie.",
+  description: "Benjamin Nie’s software projects include AgentDB, a database for AI workflows, and Scute, a campus walking route planner.",
 };
 
 const projects = [
   {
+    name: "AgentDB",
+    description: "Co-developed a C++ database for tracing AI agent workflows and investigating failures with SQL and Python. Storing repeated prompts, messages, and tool outputs only once cut storage use by 70.5% in tests with 2,000 simulated workflows.",
+    technologies: ["C++20", "Python", "SQL", "CMake", "Docker", "GitHub Actions"],
+    accent: "bg-lavender",
+  },
+  {
     name: "Scute",
     preview: ScutePreview,
     description: "Built an interactive map for finding walking directions across the University of Maryland campus. Wrote a Python routing algorithm that calculated paths in a median of 14.4 milliseconds across 300 local test routes.",
-    technologies: ["React", "Python", "Express", "Flask", "PostgreSQL", "Render"],
+    technologies: ["JavaScript", "Python", "React", "Node.js", "Express.js", "Flask", "PostgreSQL"],
     accent: "bg-blue",
     repository: "https://github.com/benjamin-nie24/scute",
   },
@@ -36,15 +42,17 @@ export default function ProjectsPage() {
                     </li>
                   ))}
                 </ul>
-                <Preview />
-                <footer className="border-t border-black/10 pt-4">
-                  <a
-                    href={repository}
-                    className="font-medium text-blue underline decoration-blue/50 underline-offset-4 hover:decoration-blue"
-                  >
-                    View {name} on GitHub <span aria-hidden="true">↗</span>
-                  </a>
-                </footer>
+                {Preview && <Preview />}
+                {repository && (
+                  <footer className="border-t border-black/10 pt-4">
+                    <a
+                      href={repository}
+                      className="font-medium text-blue underline decoration-blue/50 underline-offset-4 hover:decoration-blue"
+                    >
+                      View {name} on GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                  </footer>
+                )}
               </div>
             </article>
           </li>
